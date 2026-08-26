@@ -1,72 +1,180 @@
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=26&duration=3000&pause=1000&color=00FF41&center=true&vCenter=true&width=900&lines=Musheer+Al-Hammadi;Information+Technology+Studentr+and+Developer;Taiz+University
-</p>
-# Hi there 👋 I'm Musheer Al-Hammadi
+<div align="center">
 
-### 💻 Information Technology Programmer | 🎓 IT Student at Taiz University
+<img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"/>
 
-Welcome to my GitHub profile!
+# 👨‍💻 Musheer Al-Hammadi
 
-I'm an Information Technology student at **Taiz University** and a passionate programmer who enjoys building software solutions, learning new technologies, and solving real-world problems through code.
+### Information Technology Programmer | Taiz University Student
 
----
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=00FF41&center=true&vCenter=true&width=900&lines=Welcome+to+my+GitHub+Profile;Information+Technology+Student;Programmer+and+Problem+Solver;Cybersecurityt;Always+Learning+New+Things
 
-## 🚀 About Me
-
-- 🎓 Studying Information Technology at Taiz University
-- 💻 Programmer and Software Developer
-- 🌱 Currently improving my skills in Web Development, Databases, and Software Engineering
-- 🔍 Interested in Cybersecurity, Networking, and Modern Technologies
-- 🤝 Open to collaboration on open-source projects
-- 📚 Always learning something new
+</div>
 
 ---
 
-## 🛠️ Technologies & Tools
+<img align="right" alt="Matrix" width="420" src="https://github.com/MarikIshtar007/MarikIshtar007/blob/master/Musheer Al-Hammadi
+
+Location: Yemen 🇾🇪
+
+University: Taiz University
+
+Major: Information Technology
+
+Role: Programmer & Student
+
+Interests:
+  - Software Development
+  - Cybersecurity
+  - Networking
+  - Databases
+  - Web Development
+  - Open Source
+```
+
+I am an Information Technology student at **Taiz University** with a strong passion for programming and technology.
+
+I enjoy building applications, solving technical challenges, learning new technologies, and continuously improving my development skills.
+
+---
+
+## ⚡ Tech Stack
 
 ### Programming Languages
-https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white
-https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white
-https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white
-https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white
 
-### Web Development
-https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+<p>
+<img src="https://skillicons.dev/icons?i=cpp,c,java,python,php,js" rontend Development
 
-ttps://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,bootstrap,j</p>
 
-### Tools
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual%20studio%20code&logoColor=white)
+### Backend Development
 
-itHub Stats
+<p>
+https://skillicons.dev/icons?i=php,nodejs
+</p>
 
-![GitHub Stats](https://github-readme-stats.vercel.app/apiSERNAME&show_icons=true&theme=tokyonight
+### Databases
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=yonight
+<p>
+<img src="https://skillicons.devysql
+</p>
 
----
+### Tools & Technologies
 
-## 🎯 Current Goals
-
-- Learn advanced software development practices
-- Build professional projects
-- Contribute to open-source communities
-- Strengthen cybersecurity and networking skills
-- Graduate with excellence from Taiz University
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vx,androidstudio
+</p>
 
 ---
 
-## 📫 Connect With Me
+## 💻 Who Am I?
 
-- GitHub: https://github.com/YOUR_USERNAME
-- LinkedIn: YOUR_LINKEDIN
-- Email: YOUR_EMAIL
+```python
+class MusheerAlHammadi:
+
+    def __init__(self):
+        self.name = "Musheer Al-Hammadi"
+        self.role = "Information Technology Student"
+        self.university = "Taiz University"
+        self.location = "Yemen"
+
+    def current_focus(self):
+        return [
+            "Programming",
+            "Cybersecurity",
+            "Databases",
+            "Web Development"
+        ]
+
+    def life_goal(self):
+        return "Become a Professional IT Engineer"
+
+me = MusheerAlHammadi()
+```
 
 ---
 
-### 💡 Favorite Quote
+## 🚀 Current Goals
 
-> "Code is like humor. When you have to explain it, it's bad."
+- 📚 Complete my Information Technology degree
+- 🔒 Learn Cybersecurity professionally
+- 🌐 Build advanced Web Applications
+- 🛠️ Create useful Open Source Projects
+- 💡 Improve problem solving and algorithms skills
+
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+
+https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=chartreuse-dark
+
+https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=chartreuse-dark
+
+</p>
+
+---
+
+## 🔥 GitHub Streak
+
+<p align="center">
+https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=chartreuse-dark
+</p>
+
+---
+
+## 🐍 Contribution Snake
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg">
+# 🌐 Connect With Me
+
+<p align="center">
+
+<a href="https://github.com/YOUR
+<img src="https://img.shields.io/ub-00FF41?style=for-the-badge&logo=github&logoColor=black
+</a>
+
+YOUR_EMAIL
+<imgs://img.shields.io/badge/Email-00FF41?style=for-the-badge&logo=gmail&logoColor=black
+</a>
+
+YOUR_LINKEDIN
+https://img.shields.io/badge/LinkedIn-00FF41?style=for-the-badge&logo=linkedin&logoColor=black
+</a>
+
+</p>
+
+---
+
+<div align="center">
+
+### 💚 SYSTEM STATUS
+
+```diff
++ Programmer Online
++ Learning New Technologies
++ Building Future Projects
++ Cybersecurity Mode Enabled
+```
+
+</div>
+
+<div align="center">
+
+### 👁 Visitor Counter
+
+![](https://komarev/ghpvc/?username=YOUR_USERNAME&color=00ff41&style=for-the-badge
+
+</div>
+
+---
+
+<div align="center">
+
+> "The quieter you become, the more you are able to hear."
+
+🟢 Thanks for visiting my profile.
+
+</div>
