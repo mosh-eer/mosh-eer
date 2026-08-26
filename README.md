@@ -1,4 +1,6 @@
-<img align="right" alt="Coding" width="400" src="https://media.tenor.com/2uyEN
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=26&duration=3000&pause=1000&color=00FF41&center=true&vCenter=true&width=900&lines=Musheer+Al-Hammadi;Information+Technology+Studentr+and+Developer;Taiz+University
+</p>
 # Hi there 👋 I'm Musheer Al-Hammadi
 
 ### 💻 Information Technology Programmer | 🎓 IT Student at Taiz University
