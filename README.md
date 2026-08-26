@@ -1,3 +1,4 @@
+<img align="right" alt="Coding" width="400" src="https://media.tenor.com/2uyEN
 # Hi there 👋 I'm Musheer Al-Hammadi
 
 ### 💻 Information Technology Programmer | 🎓 IT Student at Taiz University
